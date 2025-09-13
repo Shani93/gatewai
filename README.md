@@ -1,0 +1,2 @@
+# gatewai
+GCC static
